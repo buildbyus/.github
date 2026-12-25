@@ -45,6 +45,7 @@ Para participar, [pede acesso](https://buildbyus.github.io/join/) com uma conta 
 <a href="https://github.com/goncalo-floro"><img src="https://github.com/goncalo-floro.png?size=128" width="64" height="64" alt="goncalo-floro" title="goncalo-floro"></a>
 <a href="https://github.com/ivan-horoshko"><img src="https://github.com/ivan-horoshko.png?size=128" width="64" height="64" alt="ivan-horoshko" title="ivan-horoshko"></a>
 <a href="https://github.com/bernardoam05"><img src="https://github.com/bernardoam05.png?size=128" width="64" height="64" alt="bernardoam05" title="bernardoam05"></a>
+<a href="https://github.com/Apmds"><img src="https://github.com/Apmds.png?size=128" width="64" height="64" alt="Apmds" title="Apmds"></a>
 <!-- /pessoas -->
 
 Tap a face to see that person's GitHub profile.
