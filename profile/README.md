@@ -4,16 +4,6 @@
 
 ### [See the projects](https://buildbyus.github.io/projects/) or [add yours](https://buildbyus.github.io/join/)
 
-## Who is here
-
-<!-- pessoas -->
-<a href="https://buildbyus.github.io/people/goncalo-floro/"><img src="https://github.com/goncalo-floro.png?size=128" width="64" height="64" alt="goncalo-floro" title="goncalo-floro"></a>
-<a href="https://buildbyus.github.io/people/ivan-horoshko/"><img src="https://github.com/ivan-horoshko.png?size=128" width="64" height="64" alt="ivan-horoshko" title="ivan-horoshko"></a>
-<a href="https://buildbyus.github.io/people/bernardoam05/"><img src="https://github.com/bernardoam05.png?size=128" width="64" height="64" alt="bernardoam05" title="bernardoam05"></a>
-<!-- /pessoas -->
-
-Tap a face to see that person's page, or [see everyone](https://buildbyus.github.io/people/).
-
 ## Why it exists
 
 Good projects often end up forgotten in a folder. Here they get a page anyone can open, with the names of everyone who helped.
@@ -48,3 +38,13 @@ Muitos projetos bons acabam esquecidos numa pasta. Aqui têm uma página que qua
 Para participar, [pede acesso](https://buildbyus.github.io/join/) com uma conta no GitHub. Quando fores aceite, recebes o teu espaço, com um exemplo pronto a mudar.
 
 </details>
+
+## Who is here
+
+<!-- pessoas -->
+<a href="https://buildbyus.github.io/people/goncalo-floro/"><img src="https://github.com/goncalo-floro.png?size=128" width="64" height="64" alt="goncalo-floro" title="goncalo-floro"></a>
+<a href="https://buildbyus.github.io/people/ivan-horoshko/"><img src="https://github.com/ivan-horoshko.png?size=128" width="64" height="64" alt="ivan-horoshko" title="ivan-horoshko"></a>
+<a href="https://buildbyus.github.io/people/bernardoam05/"><img src="https://github.com/bernardoam05.png?size=128" width="64" height="64" alt="bernardoam05" title="bernardoam05"></a>
+<!-- /pessoas -->
+
+Tap a face to see that person's page, or [see everyone](https://buildbyus.github.io/people/).
